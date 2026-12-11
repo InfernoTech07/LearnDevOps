@@ -17,7 +17,7 @@ public class PaymentController {
     @Autowired
     private PaymentService paymentService;
 
-    // Transfer money between two accounts
+    // Transfer money between two accounts which will be debit and credit feature
     @PostMapping("/transfer")
     public ResponseEntity<PaymentResponse> transferPayment(
             @Valid @RequestBody PaymentRequest request) {
